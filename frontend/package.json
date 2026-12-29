@@ -1,0 +1,11 @@
+# Placeholder for dashboard package
+{
+  "name": "codex-cloud-x-dashboard",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "echo Dashboard optional - implement Vite app here",
+    "build": "echo Build not required for Telegram-primary operation"
+  }
+}

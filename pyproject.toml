@@ -1,0 +1,29 @@
+[project]
+name = "codex-cloud-x"
+version = "1.0.0"
+description = "Advanced Local AI Coding Agent - Telegram primary, Ollama inference"
+requires-python = ">=3.11"
+dependencies = [
+    "python-telegram-bot[ext]>=21.0",
+    "ollama>=0.3.0",
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "sqlalchemy>=2.0.36",
+    "alembic>=1.14.0",
+    "pydantic>=2.10.0",
+    "pydantic-settings>=2.6.0",
+    "python-dotenv>=1.0.1",
+    "aiofiles>=24.1.0",
+    "gitpython>=3.1.43",
+    "playwright>=1.49.0",
+    "pytest>=8.3.0",
+    "httpx>=0.28.0",
+    "pyyaml>=6.0.2",
+    "psutil>=6.1.0",
+    "structlog>=24.4.0",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+pythonpath = ["."]
